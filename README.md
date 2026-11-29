@@ -202,6 +202,7 @@
 ## Stack
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0232-implement-queue-using-stacks) |
@@ -258,6 +259,7 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0130-surrounded-regions) |
+| [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0207-course-schedule) |
 | [0695-max-area-of-island](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0695-max-area-of-island) |
@@ -362,4 +364,12 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0503-next-greater-element-ii) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
