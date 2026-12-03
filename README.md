@@ -67,6 +67,7 @@
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
 |  |
@@ -157,6 +158,7 @@
 | [0231-power-of-two](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2235-add-two-integers) |
+| [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
 ## Memoization
 |  |
 | ------- |
