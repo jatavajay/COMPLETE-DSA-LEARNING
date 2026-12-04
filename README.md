@@ -57,6 +57,7 @@
 | [0733-flood-fill](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1020-number-of-enclaves) |
@@ -123,6 +124,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Breadth-First Search
 |  |
@@ -156,6 +158,7 @@
 | [0048-rotate-image](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2235-add-two-integers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
@@ -385,4 +388,16 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0102-binary-tree-level-order-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0145-binary-tree-postorder-traversal) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
