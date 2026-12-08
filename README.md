@@ -116,6 +116,7 @@
 | ------- |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0300-longest-increasing-subsequence) |
@@ -270,6 +271,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0145-binary-tree-postorder-traversal) |
@@ -383,6 +385,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
@@ -391,6 +394,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0094-binary-tree-inorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0102-binary-tree-level-order-traversal) |
 | [0110-balanced-binary-tree](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0145-binary-tree-postorder-traversal) |
 ## Minimax
@@ -409,4 +413,8 @@
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2396-strictly-palindromic-number) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
