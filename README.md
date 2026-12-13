@@ -59,6 +59,7 @@
 | [0735-asteroid-collision](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0997-find-the-town-judge) |
 | [1020-number-of-enclaves](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1020-number-of-enclaves) |
@@ -100,6 +101,7 @@
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0217-contains-duplicate) |
 | [0451-sort-characters-by-frequency](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 ## Backtracking
 |  |
@@ -297,6 +299,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -366,10 +369,12 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -422,4 +427,16 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
