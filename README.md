@@ -31,6 +31,7 @@
 | [0041-first-missing-positive](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0073-set-matrix-zeroes) |
@@ -120,6 +121,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -303,6 +305,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
