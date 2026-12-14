@@ -47,6 +47,7 @@
 | [0217-contains-duplicate](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0322-coin-change](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0496-next-greater-element-i) |
@@ -305,6 +306,7 @@
 | [0148-sort-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
@@ -346,6 +348,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0300-longest-increasing-subsequence) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0704-binary-search](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0704-binary-search) |
 ## Topological Sort
 |  |
@@ -439,6 +442,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0148-sort-list) |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -452,4 +456,20 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Segment Tree
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Ordered Set
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Treap
+|  |
+| ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 <!---LeetCode Topics End-->
