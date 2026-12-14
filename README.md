@@ -199,6 +199,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0142-linked-list-cycle-ii) |
@@ -300,6 +301,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
@@ -372,6 +374,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 | [0451-sort-characters-by-frequency](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Bucket Sort
@@ -434,6 +437,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 ## Radix Sort
@@ -444,4 +448,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
