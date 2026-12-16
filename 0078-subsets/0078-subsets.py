@@ -2,16 +2,14 @@ class Solution:
     def subsets(self, nums: List[int]) -> List[List[int]]:
         result = []
         subset = []
-        def backtrack(i):
-            if i>=len(nums):
-                result.append(subset.copy())
-                return
-            # case 1: include the number of current index
-            subset.append(nums[i])
-            backtrack(i+1)
-
-            # case 2: not include number
-            subset.pop()
-            backtrack(i+1)
-        backtrack(0)
+        self.backtrack(subset ,result, nums,0)
         return result
+    def backtrack(self, subset, result ,nums,ind):
+        if ind>=len(nums):
+            result.append(subset.copy())
+            return 
+        subset.append(nums[ind])
+        self.backtrack(subset,result,nums,ind+1)
+
+        subset.pop()
+        self.backtrack(subset,result,nums,ind+1)
