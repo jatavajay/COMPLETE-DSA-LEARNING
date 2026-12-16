@@ -68,6 +68,7 @@
 | [1254-number-of-closed-islands](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1254-number-of-closed-islands) |
 | [1480-running-sum-of-1d-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1672-richest-customer-wealth) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1929-concatenation-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -110,6 +111,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0078-subsets) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,6 +119,7 @@
 | [0136-single-number](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Dynamic Programming
 |  |
@@ -169,6 +172,7 @@
 | [0231-power-of-two](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
 | [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2396-strictly-palindromic-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
@@ -341,6 +345,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 ## Binary Search
 |  |
@@ -475,4 +480,8 @@
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
