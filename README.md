@@ -8,6 +8,7 @@
 | [0008-string-to-integer-atoi](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0205-isomorphic-strings) |
@@ -110,6 +111,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
@@ -124,6 +126,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
@@ -396,6 +399,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Floyd's Cycle Finding Algorithm
 |  |
