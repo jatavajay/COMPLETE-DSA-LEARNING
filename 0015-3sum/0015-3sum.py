@@ -1,40 +1,36 @@
-
-class Solution:
-    def threeSum(self, nums: list[int]) -> list[list[int]]:
-
-        nums.sort()
+class Solution(object):
+    def threeSum(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: List[List[int]]
+        """
         result = []
+        nums.sort()
 
-        for i in range(len(nums)):
+        i = 0
 
-            # Skip duplicate numbers
-            if i > 0 and nums[i] == nums[i - 1]:
-                continue
+        while i < len(nums)-2:
+            j = i+1
+            k = len(nums)-1
 
-            left = i + 1
-            right = len(nums) - 1
+            while j < k:
+                s = nums[i]+nums[j]+nums[k]
 
-            while left < right:
+                if s == 0:
+                    triplet = [nums[i], nums[j], nums[k]]
 
-                total = nums[i] + nums[left] + nums[right]
+                    if triplet not in result:
+                        result.append(triplet)
 
-                if total == 0:
-                    result.append([nums[i], nums[left], nums[right]])
+                    j += 1
+                    k -= 1
 
-                    left += 1
-                    right -= 1
-
-                    # Skip duplicate numbers
-                    while left < right and nums[left] == nums[left - 1]:
-                        left += 1
-
-                    while left < right and nums[right] == nums[right + 1]:
-                        right -= 1
-
-                elif total < 0:
-                    left += 1
+                elif s > 0:
+                    k -= 1
 
                 else:
-                    right -= 1
+                    j += 1
+
+            i += 1
 
         return result
