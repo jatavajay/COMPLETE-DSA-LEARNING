@@ -74,6 +74,7 @@
 | [1929-concatenation-of-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1929-concatenation-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2908-minimum-sum-of-mountain-triplets-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3882-minimum-xor-path-in-a-grid) |
