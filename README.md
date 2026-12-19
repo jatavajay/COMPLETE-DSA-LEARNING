@@ -35,6 +35,7 @@
 | [0041-first-missing-positive](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
@@ -123,6 +124,7 @@
 | [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0216-combination-sum-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -502,4 +504,8 @@
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
