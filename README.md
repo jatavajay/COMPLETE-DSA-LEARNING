@@ -57,6 +57,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0322-coin-change](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0416-partition-equal-subset-sum) |
+| [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0542-01-matrix) |
@@ -115,6 +116,7 @@
 | [0169-majority-element](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0217-contains-duplicate) |
 | [0451-sort-characters-by-frequency](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 ## Backtracking
@@ -214,6 +216,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -356,6 +359,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -392,6 +396,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 ## Trie
 |  |
