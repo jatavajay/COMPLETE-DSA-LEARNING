@@ -80,6 +80,7 @@
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2367-number-of-arithmetic-triplets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2367-number-of-arithmetic-triplets) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3875-construct-uniform-parity-array-i) |
@@ -119,6 +120,7 @@
 | [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Backtracking
 |  |
 | ------- |
@@ -222,6 +224,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2367-number-of-arithmetic-triplets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2396-strictly-palindromic-number) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Linked List
 |  |
 | ------- |
@@ -398,6 +401,7 @@
 | ------- |
 | [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Trie
 |  |
 | ------- |
