@@ -67,6 +67,7 @@
 | [0733-flood-fill](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0994-rotting-oranges) |
@@ -401,6 +402,7 @@
 | ------- |
 | [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0860-lemonade-change) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Trie
 |  |
