@@ -39,6 +39,7 @@
 | [0051-n-queens](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0075-sort-colors) |
@@ -149,6 +150,7 @@
 | [0022-generate-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -403,6 +405,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0860-lemonade-change) |
