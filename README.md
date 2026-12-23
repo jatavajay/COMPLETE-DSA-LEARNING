@@ -21,6 +21,7 @@
 | [0796-rotate-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0796-rotate-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2262-total-appeal-of-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2262-total-appeal-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2390-removing-stars-from-a-string) |
 ## Array
 |  |
@@ -109,6 +110,7 @@
 | [0997-find-the-town-judge](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0997-find-the-town-judge) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2094-finding-3-digit-even-numbers](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2094-finding-3-digit-even-numbers) |
+| [2262-total-appeal-of-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2262-total-appeal-of-a-string) |
 | [2367-number-of-arithmetic-triplets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2367-number-of-arithmetic-triplets) |
 ## Sorting
 |  |
@@ -164,6 +166,7 @@
 | [0542-01-matrix](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
+| [2262-total-appeal-of-a-string](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2262-total-appeal-of-a-string) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Breadth-First Search
 |  |
