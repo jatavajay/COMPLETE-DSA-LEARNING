@@ -1,11 +1,13 @@
 class Solution:
     def nextGreaterElements(self, nums: list[int]) -> list[int]:
-        res = []
-        for i in range (len(nums)):
-            for j in nums[i:]+nums[:i]:
-                if j>nums[i]:
-                    res.append(j)
-                    break
-            else:
-                res.append(-1)
+        n = len(nums)
+        stack = []
+        res = [-1]*n
+        
+        for i in range (n*2-1,-1,-1):
+            while stack and stack[-1]<=nums[i%n]:
+                stack.pop()
+            if i<n and stack:
+                res[i] = stack[-1]
+            stack.append(nums[i%n])
         return res
