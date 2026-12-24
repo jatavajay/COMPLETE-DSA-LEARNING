@@ -201,6 +201,7 @@
 | [0048-rotate-image](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0319-bulb-switcher) |
 | [0877-stone-game](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -490,6 +491,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/2396-strictly-palindromic-number) |
 ## DP on Trees
 |  |
