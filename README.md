@@ -77,6 +77,7 @@
 | [0912-sort-an-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0997-find-the-town-judge) |
+| [1004-max-consecutive-ones-iii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1254-number-of-closed-islands) |
 | [1480-running-sum-of-1d-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1480-running-sum-of-1d-array) |
@@ -264,6 +265,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0643-maximum-average-subarray-i](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1004-max-consecutive-ones-iii) |
 ## Stack
 |  |
 | ------- |
@@ -345,6 +347,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1480-running-sum-of-1d-array) |
 ## Divide and Conquer
 |  |
@@ -401,6 +404,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0704-binary-search](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/jatavajay/COMPLETE-DSA-LEARNING/tree/master/1004-max-consecutive-ones-iii) |
 ## Topological Sort
 |  |
 | ------- |
